@@ -1,6 +1,17 @@
 <VersionInfo>
-  <CurrentLatestVersion>26.12.7.2</CurrentLatestVersion>
+  <CurrentLatestVersion>26.12.23.4</CurrentLatestVersion>
   <Releases>
+    <Release>
+      <ReleaseVersion>26.12.23.4</ReleaseVersion>
+      <ReleaseTitle>SSC Dynamic Weather and Soaring Wildlife (Beta)</ReleaseTitle>
+      <ReleaseNotes>
+        Full SSC Dynamic Weather integration, including Manual and Practice modes.
+        Dynamic Weather details and fingerprint validation in IGC results.
+        New optional Soaring Wildlife beta with dedicated in-game panel, radar and scoring.
+        Updated EFB Companion with Dynamic Weather support and audio cues.
+        Improved MSFS task setup reliability and error reporting.
+      </ReleaseNotes>
+    </Release>
     <Release>
       <ReleaseVersion>26.12.7.2</ReleaseVersion>
       <ReleaseTitle>Flap Happy companion integration</ReleaseTitle>
