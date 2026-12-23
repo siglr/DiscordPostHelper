@@ -1,6 +1,16 @@
 <VersionInfo>
-  <CurrentLatestVersion>26.12.23.4</CurrentLatestVersion>
+  <CurrentLatestVersion>26.12.23.7</CurrentLatestVersion>
   <Releases>
+    <Release>
+      <ReleaseVersion>26.12.23.7</ReleaseVersion>
+      <ReleaseTitle>Dynamic Weather and Event group fixes</ReleaseTitle>
+      <ReleaseNotes>
+        Fixed weather details for compact SSC Dynamic Weather presets.
+        Simplified the displayed SSC Dynamic Weather app version.
+        Always use the upcoming Event group defined in the DPHX when feeding SSC-Tracker.
+        Restored DPHX downloads using the existing task GUID for Dynamic Weather tasks.
+      </ReleaseNotes>
+    </Release>
     <Release>
       <ReleaseVersion>26.12.23.4</ReleaseVersion>
       <ReleaseTitle>SSC Dynamic Weather and Soaring Wildlife (Beta)</ReleaseTitle>
