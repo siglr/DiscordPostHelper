@@ -1,6 +1,16 @@
 <VersionInfo>
-  <CurrentLatestVersion>26.12.27.1</CurrentLatestVersion>
+  <CurrentLatestVersion>26.12.28.1</CurrentLatestVersion>
   <Releases>
+    <Release>
+      <ReleaseVersion>26.12.28.1</ReleaseVersion>
+      <ReleaseTitle>Soaring Wildlife improvements</ReleaseTitle>
+      <ReleaseNotes>
+        Fixed synchronization of Soaring Wildlife settings between the in-sim panel and WSG EFB.
+        Added VR-tested bird marker sizes: None, Small, Medium and Normal, preserving full-size markers beyond 400 m.
+        Simplified Wildlife settings and added a numerical display of the maximum visible birds.
+        Fixed a rare Wildlife engine crash when relocating during bird creation.
+      </ReleaseNotes>
+    </Release>
     <Release>
       <ReleaseVersion>26.12.27.1</ReleaseVersion>
       <ReleaseTitle>Soaring Wildlife startup fix and Dynamic Weather improvements</ReleaseTitle>
