@@ -1,6 +1,14 @@
 <VersionInfo>
-  <CurrentLatestVersion>26.12.28.1</CurrentLatestVersion>
+  <CurrentLatestVersion>27.1.2.1</CurrentLatestVersion>
   <Releases>
+    <Release>
+      <ReleaseVersion>27.1.2.1</ReleaseVersion>
+      <ReleaseTitle>Soaring Wildlife for larger tasks and faster population calculations</ReleaseTitle>
+      <ReleaseNotes>
+        Support for larger areas and longer tasks with Soaring Wildlife.
+        Significantly faster Soaring Wildlife population calculations in Task Builder using WSG Listener.
+      </ReleaseNotes>
+    </Release>
     <Release>
       <ReleaseVersion>26.12.28.1</ReleaseVersion>
       <ReleaseTitle>Soaring Wildlife improvements</ReleaseTitle>
